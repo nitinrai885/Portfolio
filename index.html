@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitin Rai | Data Analyst Portfolio</title>
+    <meta name="description"
+        content="Nitin Rai - Data Analyst Portfolio. Data Analyst with a solid foundation in Python, SQL, and Power BI.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <span class="loader-text">Initializing Portfolio...</span>
+        </div>
+    </div>
+
+    <!-- Overlay for mobile menu -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+
+                <nav class="nav-links" id="nav-links">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#training" class="nav-link">Training</a>
+                    <a href="#certificates" class="nav-link">Certificates</a>
+                    <a href="#achievements" class="nav-link">Achievements</a>
+                    <a href="#extracurriculars" class="nav-link">Activities</a>
+                    <a href="#education" class="nav-link">Education</a>
+                    <a href="#resume" class="nav-link">Resume</a>
+                    <a href="#contact" class="nav-link nav-cta">Contact</a>
+                </nav>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode"
+                    style="background: none; border: none; font-size: 1.4rem; color: var(--text-dark); cursor: pointer; padding: 0.4rem; margin-left: 1rem;">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <!-- Left: Text Content -->
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse"></span>
+                        Available for opportunities
+                    </div>
+
+                    <h1 class="hero-name">
+                        Hi, I'm <span class="highlight">Nitin</span><br>Rai
+                    </h1>
+
+                    <div class="hero-title">
+                        <i class="fas fa-chart-line" style="color:var(--accent)"></i>
+                        <span id="typed-text">Data Analyst</span><span class="typed-cursor">|</span>
+                    </div>
+
+                    <p class="hero-desc">
+                        I aim to apply my analytical and problem-solving skills in a dynamic work environment. A quick
+                        learner who thrives on challenges and seeks diverse experiences for continuous growth.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-chart-bar"></i> View Projects
+                        </a>
+                        <a href="Nitin_Rai_Resume.pdf" class="btn btn-outline" download="Nitin_Rai_Resume.pdf">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="hero-stat-number">4+</div>
+                            <div class="hero-stat-label">Projects</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-number">8.2</div>
+                            <div class="hero-stat-label">CGPA</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-number">10+</div>
+                            <div class="hero-stat-label">Tools</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Code Card Visual -->
+                <div class="hero-visual">
+                    <div class="floating-badge badge-python">
+                        <i class="fab fa-python" style="color:#38bdf8"></i> Python
+                    </div>
+                    <div class="floating-badge badge-powerbi">
+                        <i class="fas fa-chart-pie" style="color:#f2c94c"></i> Power BI
+                    </div>
+                    <div class="floating-badge badge-sql">
+                        <i class="fas fa-database" style="color:#a78bfa"></i> SQL
+                    </div>
+
+                    <div class="hero-card">
+                        <div class="card-header">
+                            <div class="card-dots">
+                                <span class="card-dot red"></span>
+                                <span class="card-dot yellow"></span>
+                                <span class="card-dot green"></span>
+                            </div>
+                            <span class="card-title">analyst.py</span>
+                        </div>
+                        <div class="code-block">
+                            <div><span class="code-purple">const</span> <span class="code-blue">analyst</span> = {</div>
+                            <div>&nbsp;&nbsp;<span class="code-teal">name</span>: <span class="code-green">"Nitin
+                                    Rai"</span>,</div>
+                            <div>&nbsp;&nbsp;<span class="code-teal">role</span>: <span class="code-green">"Data
+                                    Analyst"</span>,</div>
+                            <div>&nbsp;&nbsp;<span class="code-teal">education</span>: <span class="code-green">"B.Tech
+                                    CSE"</span>,</div>
+                            <div>&nbsp;&nbsp;<span class="code-teal">university</span>: <span
+                                    class="code-green">"LPU"</span>,</div>
+                            <div>&nbsp;&nbsp;<span class="code-teal">skills</span>: [</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">"Python"</span>, <span
+                                    class="code-orange">"SQL"</span>, <span class="code-orange">"Excel"</span>,</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">"Power BI"</span>, <span
+                                    class="code-orange">"Tableau"</span>,</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">"Pandas"</span>, <span
+                                    class="code-orange">"NumPy"</span></div>
+                            <div>&nbsp;&nbsp;],</div>
+                            <div>&nbsp;&nbsp;<span class="code-teal">available</span>: <span
+                                    class="code-purple">true</span></div>
+                            <div>};</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TECH TICKER ===== -->
+        <div class="ticker-section">
+            <div class="ticker-track">
+                <span class="ticker-item"><i class="fab fa-python"></i> Python</span>
+                <span class="ticker-item"><i class="fas fa-database"></i> SQL</span>
+                <span class="ticker-item"><i class="fas fa-chart-pie"></i> Power BI</span>
+                <span class="ticker-item"><i class="fas fa-table"></i> Pandas</span>
+                <span class="ticker-item"><i class="fas fa-chart-line"></i> Matplotlib</span>
+                <span class="ticker-item"><i class="fas fa-eye"></i> Tableau</span>
+                <span class="ticker-item"><i class="fas fa-file-excel"></i> Advanced Excel</span>
+                <span class="ticker-item"><i class="fas fa-wave-square"></i> Seaborn</span>
+                <span class="ticker-item"><i class="fas fa-project-diagram"></i> Plotly</span>
+                <span class="ticker-item"><i class="fab fa-js"></i> Django</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="ticker-item"><i class="fab fa-python"></i> Python</span>
+                <span class="ticker-item"><i class="fas fa-database"></i> SQL</span>
+                <span class="ticker-item"><i class="fas fa-chart-pie"></i> Power BI</span>
+                <span class="ticker-item"><i class="fas fa-table"></i> Pandas</span>
+                <span class="ticker-item"><i class="fas fa-chart-line"></i> Matplotlib</span>
+                <span class="ticker-item"><i class="fas fa-eye"></i> Tableau</span>
+                <span class="ticker-item"><i class="fas fa-file-excel"></i> Advanced Excel</span>
+                <span class="ticker-item"><i class="fas fa-wave-square"></i> Seaborn</span>
+                <span class="ticker-item"><i class="fas fa-project-diagram"></i> Plotly</span>
+                <span class="ticker-item"><i class="fab fa-js"></i> Django</span>
+            </div>
+        </div>
+
+        <!-- ===== ABOUT SECTION ===== -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-user"></i> About Me</div>
+                    <h2>Know Who <span>I Am</span></h2>
+                    <div class="section-divider"></div>
+                    <p>A passionate Computer Science student with a focus on data analytics and turning complex data
+                        into actionable insights.</p>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Left: Avatar Box -->
+                    <div class="about-image-wrapper reveal reveal-left">
+                        <div class="about-image-box" style="padding:0; overflow:hidden;">
+                            <img src="images/my_photo.png" alt="Nitin Rai"
+                                style="width:100%; height:100%; object-fit:cover; border-radius: var(--radius-lg);">
+                        </div>
+                        <div class="about-experience-badge">
+                            <div class="exp-number">4+</div>
+                            <div class="exp-label">Projects Done</div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Content -->
+                    <div class="about-content-block reveal reveal-right">
+                        <h3 style="font-size:1.6rem; margin-bottom:1rem;">I'm a <span style="color:var(--primary)">Data
+                                Analyst</span> & CS Student</h3>
+                        <p>I am a Computer Science student who enjoys working with data and solving problems. My focus
+                            is on analyzing data and presenting insights that help organizations make smarter decisions.
+                        </p>
+                        <p>I aim to apply my analytical and problem-solving skills in a dynamic work environment. A
+                            quick
+                            learner who thrives on challenges and seeks diverse experiences for continuous growth.</p>
+
+                        <div class="about-info-cards">
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="info-card-text">
+                                    <div class="info-card-label">Email</div>
+                                    <div class="info-card-value">nitinrai885@gmail.com</div>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-phone"></i></div>
+                                <div class="info-card-text">
+                                    <div class="info-card-label">Phone</div>
+                                    <div class="info-card-value">+91 6393139374</div>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="info-card-text">
+                                    <div class="info-card-label">Location</div>
+                                    <div class="info-card-value">India</div>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <div class="info-card-text">
+                                    <div class="info-card-label">Degree</div>
+                                    <div class="info-card-value">B.Tech CSE — LPU</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-stats-row">
+                            <div class="stat-item">
+                                <div class="stat-number">B.Tech</div>
+                                <div class="stat-label">CSE Student</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">4+</div>
+                                <div class="stat-label">Core Projects</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">82%</div>
+                                <div class="stat-label">Matric Score</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS SECTION ===== -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-code"></i> Skills</div>
+                    <h2>Professional <span>Skills</span></h2>
+                    <div class="section-divider"></div>
+                    <p>My technical toolkit for transforming raw data into meaningful insights.</p>
+                </div>
+
+                <div class="skills-layout reveal reveal-up">
+                    <!-- Left: Technical Skills -->
+                    <div>
+                        <div class="skills-col-title">
+                            <i class="fas fa-laptop-code"></i> Technical Expertise
+                        </div>
+
+                        <div class="skills-col-title"
+                            style="font-size:0.9rem; color:var(--text-light); font-weight:500; margin-bottom:0.8rem; margin-top:0;">
+                            Programming & Web Development
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip lang"><i class="fab fa-python" style="color:#38bdf8"></i>
+                                Python</span>
+                            <span class="skill-chip lang"><i class="fab fa-java" style="color:#f89820"></i> Java</span>
+                            <span class="skill-chip lang">C</span>
+                            <span class="skill-chip lang">C++</span>
+                            <span class="skill-chip lang"><i class="fab fa-html5" style="color:#e34f26"></i> HTML</span>
+                            <span class="skill-chip lang"><i class="fab fa-css3-alt" style="color:#1572b6"></i>
+                                CSS</span>
+                            <span class="skill-chip lang"><i class="fab fa-js" style="color:#f7df1e"></i>
+                                JavaScript</span>
+                        </div>
+
+                        <div class="skills-col-title"
+                            style="font-size:0.9rem; color:var(--text-light); font-weight:500; margin-bottom:0.8rem; margin-top:1rem;">
+                            Data Analytics, Libraries & Databases
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><i class="fas fa-database" style="color:var(--primary)"></i>
+                                SQLite</span>
+                            <span class="skill-chip"><i class="fas fa-database" style="color:#47A248"></i>
+                                MongoDB</span>
+                            <span class="skill-chip"><i class="fas fa-table" style="color:var(--success)"></i>
+                                Pandas</span>
+                            <span class="skill-chip"><i class="fas fa-square-root-alt" style="color:var(--accent)"></i>
+                                NumPy</span>
+                            <span class="skill-chip"><i class="fas fa-chart-line" style="color:var(--warning)"></i>
+                                Matplotlib</span>
+                            <span class="skill-chip"><i class="fas fa-brain" style="color:#f2c94c"></i>
+                                Scikit-learn</span>
+                            <span class="skill-chip"><i class="fas fa-broom" style="color:var(--accent2)"></i> Data
+                                Cleaning</span>
+                            <span class="skill-chip"><i class="fas fa-cogs" style="color:var(--accent)"></i> Data
+                                Preprocessing</span>
+                            <span class="skill-chip"><i class="fas fa-search" style="color:var(--warning)"></i>
+                                EDA</span>
+                            <span class="skill-chip"><i class="fas fa-chart-bar" style="color:var(--success)"></i> Data
+                                Visualization</span>
+                        </div>
+
+                        <div class="skills-col-title"
+                            style="font-size:0.9rem; color:var(--text-light); font-weight:500; margin-bottom:0.8rem; margin-top:1rem;">
+                            Tools
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><i class="fas fa-chart-pie" style="color:#f2c94c"></i> Power
+                                BI</span>
+                            <span class="skill-chip"><i class="fas fa-eye" style="color:#0072c6"></i> Tableau</span>
+                            <span class="skill-chip"><i class="fas fa-file-excel" style="color:#217346"></i>
+                                Excel</span>
+                            <span class="skill-chip"><i class="fas fa-book-open" style="color:#f37626"></i> Jupyter
+                                Notebook</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Soft Skills -->
+                    <div>
+                        <div class="skills-col-title">
+                            <i class="fas fa-users"></i> Professional Attributes
+                        </div>
+
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon"><i class="fas fa-crown"></i></div>
+                            <div class="soft-skill-body">
+                                <h4>Leadership & Teamwork</h4>
+                                <p>Guiding teams effectively while collaborating to achieve shared goals.</p>
+                            </div>
+                        </div>
+
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon"><i class="fas fa-puzzle-piece"></i></div>
+                            <div class="soft-skill-body">
+                                <h4>Problem Solving</h4>
+                                <p>Tackling complex challenges with efficient and logical thinking.</p>
+                            </div>
+                        </div>
+
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon"><i class="fas fa-clock"></i></div>
+                            <div class="soft-skill-body">
+                                <h4>Time Management</h4>
+                                <p>Delivering high-quality results efficiently under tight deadlines.</p>
+                            </div>
+                        </div>
+
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon"><i class="fas fa-balance-scale"></i></div>
+                            <div class="soft-skill-body">
+                                <h4>Decision Making</h4>
+                                <p>Making data-driven, strategic choices in ambiguous environments.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS SECTION ===== -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-folder-open"></i> Portfolio</div>
+                    <h2>Featured <span>Projects</span></h2>
+                    <div class="section-divider"></div>
+                    <p>A selection of recent analytical work and case studies demonstrating real-world data skills.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card reveal reveal-up">
+                        <div class="project-image">
+                            <img src="images/placement_system.png" alt="Placement Management System"
+                                class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com/nitinrai885/Placement-Management-System" target="_blank"
+                                    class="project-overlay-btn">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">🛍️ WEB DEVELOPMENT</div>
+                            <h3 class="project-title">Placement Management System</h3>
+                            <p class="project-desc">Built a role-based Placement Management System for students and
+                                recruiters using Django. Streamlined job posting, application tracking, and
+                                Select/Reject workflow. Implemented secure authentication, user profile management, and
+                                resume upload features.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>SQLite</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/nitinrai885/Placement-Management-System" target="_blank"
+                                    class="project-link">
+                                    View Project <i class="fas fa-arrow-right"></i>
+                                </a>
+                                <a href="https://github.com/nitinrai885/Placement-Management-System" target="_blank"
+                                    class="project-github" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card reveal reveal-up">
+                        <div class="project-image">
+                            <img src="images/cancer_dashboard.png" alt="Cancer Analytics Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com/nitinrai885/Cancer-Analysis-and-Dashboard---PowerBI"
+                                    target="_blank" class="project-overlay-btn">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">📊 DATA ANALYTICS</div>
+                            <h3 class="project-title">Cancer Analytics Dashboard</h3>
+                            <p class="project-desc">Developed an interactive 3-page dashboard to analyze cancer stages
+                                and survival metrics. Transformed data using Power Query and constructed DAX-based KPIs.
+                                Generated actionable insights to support data-driven healthcare decisions.</p>
+                            <div class="project-tags">
+                                <span>Power BI</span>
+                                <span>DAX</span>
+                                <span>Power Query</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/nitinrai885/Cancer-Analysis-and-Dashboard---PowerBI"
+                                    target="_blank" class="project-link">
+                                    View Project <i class="fas fa-arrow-right"></i>
+                                </a>
+                                <a href="https://github.com/nitinrai885/Cancer-Analysis-and-Dashboard---PowerBI"
+                                    target="_blank" class="project-github" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="project-card reveal reveal-up">
+                        <div class="project-image">
+                            <img src="images/zomato_analytics.png" alt="Zomato Data Analytics" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com/nitinrai885/Zomato-Insights-and-Dashboard--Excel"
+                                    target="_blank" class="project-overlay-btn">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">📊 DATA ANALYTICS</div>
+                            <h3 class="project-title">Zomato Data Analytics Dashboard</h3>
+                            <p class="project-desc">Cleaned and prepared large-scale Zomato datasets using Excel and
+                                Power Query. Crafted interactive dashboards using PivotTables, PivotChart, and slicers.
+                                Analyzed restaurant performance, ratings, and customer trends to derive insights.</p>
+                            <div class="project-tags">
+                                <span>Excel</span>
+                                <span>Power Query</span>
+                                <span>PivotTables</span>
+                                <span>Slicers</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/nitinrai885/Zomato-Insights-and-Dashboard--Excel"
+                                    target="_blank" class="project-link">
+                                    View Project <i class="fas fa-arrow-right"></i>
+                                </a>
+                                <a href="https://github.com/nitinrai885/Zomato-Insights-and-Dashboard--Excel"
+                                    target="_blank" class="project-github" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 4 -->
+                    <div class="project-card reveal reveal-up">
+                        <div class="project-image">
+                            <img src="images/cancer_trends.png" alt="Cancer Trends Analysis" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com/nitinrai885/-Visualizing-and-Analyzing-Cancer-Trends-in-the-UAE-"
+                                    target="_blank" class="project-overlay-btn">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">📊 DATA ANALYTICS</div>
+                            <h3 class="project-title">Cancer Trends Analysis</h3>
+                            <p class="project-desc">Examined 10,000+ records to identify trends in cancer types and
+                                stages. Performed EDA using Pandas and NumPy, and visualized findings using Matplotlib
+                                and Seaborn.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>Matplotlib</span>
+                                <span>Seaborn</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/nitinrai885/-Visualizing-and-Analyzing-Cancer-Trends-in-the-UAE-"
+                                    target="_blank" class="project-link">
+                                    View Project <i class="fas fa-arrow-right"></i>
+                                </a>
+                                <a href="https://github.com/nitinrai885/-Visualizing-and-Analyzing-Cancer-Trends-in-the-UAE-"
+                                    target="_blank" class="project-github" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+        <!-- ===== TRAINING SECTION ===== -->
+        <section id="training" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-laptop-code"></i> Bootcamps</div>
+                    <h2>Professional <span>Training</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="achievements-grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
+                    <div class="achievement-card reveal reveal-scale">
+                        <div class="ach-icon-wrap"><i class="fas fa-laptop-code"></i></div>
+                        <div class="ach-body">
+                            <h3>Data Analytics Essentials — Online Summer Training</h3>
+                            <div class="ach-date">June 2025 - July 2025</div>
+                            <p>Completed an intensive online summer training program conducted by my university.
+                                Designed end-to-end data analytics workflows using SQL, Python, and Excel. Created
+                                interactive dashboards in Power BI and Tableau to present meaningful insights. Applied
+                                data preprocessing and data visualization techniques on real-world datasets, achieving
+                                an A grade for outstanding performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CERTIFICATES SECTION ===== -->
+        <section id="certificates" class="section">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-certificate"></i> Verified</div>
+                    <h2>My <span>Certificates</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="cert-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card reveal"
+                        onclick="window.open('https://drive.google.com/file/d/110Ndv2s5Ns362eI6E44I33-SW_u0KkYf/view?usp=drivesdk', '_blank')">
+                        <div class="cert-img-wrap">
+                            <img src="images/cert_cloud_computing.png" alt="Cloud Computing Certificate"
+                                class="cert-img">
+                            <div class="cert-hover-overlay">
+                                <i class="fas fa-expand-arrows-alt fa-2x" style="margin-bottom: 0.5rem;"></i>
+                                <span>View Full PDF</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Cloud Computing</h3>
+                            <div class="cert-meta">
+                                <span class="cert-issuer"><i class="fas fa-building"></i> NPTEL | Skill India</span>
+                                <span class="cert-year"><i class="fas fa-calendar"></i> 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card reveal"
+                        onclick="window.open('https://files.lpu.in/umsweb/skilldevcourse/SkillDevelopmentCertificates/12320578_896_20_08_2025.pdf?_gl=1%2A4kd3nh%2A_gcl_au%2AMTY4MDk0NjcwMS4xNzU5MjU1ODQw', '_blank')">
+                        <div class="cert-img-wrap">
+                            <img src="images/cert_data_analytics.png" alt="Data Analytics Essentials Certificate"
+                                class="cert-img">
+                            <div class="cert-hover-overlay">
+                                <i class="fas fa-expand-arrows-alt fa-2x" style="margin-bottom: 0.5rem;"></i>
+                                <span>View Full PDF</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Data Analytics Essentials</h3>
+                            <div class="cert-meta">
+                                <span class="cert-issuer"><i class="fas fa-building"></i> Lovely Professional
+                                    University</span>
+                                <span class="cert-year"><i class="fas fa-calendar"></i> 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card reveal"
+                        onclick="window.open('https://drive.google.com/file/d/1VClHwhRVvqXuetoHzx2UE7TGhIkZ8R5V/view?usp=drive_link', '_blank')">
+                        <div class="cert-img-wrap">
+                            <img src="images/cert_innovatex_hackathon.png" alt="InnovateX Hackathon Certificate"
+                                class="cert-img">
+                            <div class="cert-hover-overlay">
+                                <i class="fas fa-expand-arrows-alt fa-2x" style="margin-bottom: 0.5rem;"></i>
+                                <span>View Full PDF</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">InnovateX Hackathon</h3>
+                            <div class="cert-meta">
+                                <span class="cert-issuer"><i class="fas fa-building"></i> LPU | Student
+                                    Organization</span>
+                                <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="cert-card reveal"
+                        onclick="window.open('https://www.udemy.com/certificate/UC-07d47006-624d-46e9-bc54-f3178e2df063/', '_blank')">
+                        <div class="cert-img-wrap">
+                            <img src="images/cert_python.png" alt="The Complete Python Bootcamp Certificate"
+                                class="cert-img">
+                            <div class="cert-hover-overlay">
+                                <i class="fas fa-expand-arrows-alt fa-2x" style="margin-bottom: 0.5rem;"></i>
+                                <span>View Full PDF</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">The Complete Python Bootcamp</h3>
+                            <div class="cert-meta">
+                                <span class="cert-issuer"><i class="fas fa-building"></i> Udemy</span>
+                                <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 5 -->
+                    <div class="cert-card reveal"
+                        onclick="window.open('https://www.coursera.org/account/accomplishments/certificate/CBTP3MX7UZYB', '_blank')">
+                        <div class="cert-img-wrap">
+                            <img src="images/cert_hardware_os.png" alt="Hardware & Operating Systems Certificate"
+                                class="cert-img">
+                            <div class="cert-hover-overlay">
+                                <i class="fas fa-expand-arrows-alt fa-2x" style="margin-bottom: 0.5rem;"></i>
+                                <span>View Full PDF</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Hardware & Operating Systems</h3>
+                            <div class="cert-meta">
+                                <span class="cert-issuer"><i class="fas fa-building"></i> IBM | Coursera</span>
+                                <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 6 -->
+                    <div class="cert-card reveal"
+                        onclick="window.open('https://www.coursera.org/account/accomplishments/specialization/certificate/UHSI0RGB52HI', '_blank')">
+                        <div class="cert-img-wrap">
+                            <img src="images/cert_computer_communications.png" alt="Computer Communications Certificate"
+                                class="cert-img">
+                            <div class="cert-hover-overlay">
+                                <i class="fas fa-expand-arrows-alt fa-2x" style="margin-bottom: 0.5rem;"></i>
+                                <span>View Full PDF</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Computer Communications</h3>
+                            <div class="cert-meta">
+                                <span class="cert-issuer"><i class="fas fa-building"></i> Coursera</span>
+                                <span class="cert-year"><i class="fas fa-calendar"></i> 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ACHIEVEMENTS SECTION ===== -->
+        <section id="achievements" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-trophy"></i> Awards</div>
+                    <h2>My <span>Achievements</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="achievements-grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
+                    <div class="achievement-card reveal reveal-scale">
+                        <div class="ach-icon-wrap"><i class="fas fa-medal"></i></div>
+                        <div class="ach-body">
+                            <h3>3rd Rank | InnovateX 24-hour Hackathon</h3>
+                            <div class="ach-date">March 2024</div>
+                            <p>Secured 3rd rank in InnovateX 24-hour Hackathon organized by Pentaomnia | LPU.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EXTRACURRICULAR SECTION ===== -->
+        <section id="extracurriculars" class="section">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-users-cog"></i> Leadership</div>
+                    <h2>Extracurricular <span>Activities</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="achievements-grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
+                    <div class="achievement-card reveal reveal-scale">
+                        <div class="ach-icon-wrap"><i class="fas fa-users-cog"></i></div>
+                        <div class="ach-body">
+                            <h3>Event Head | PentaOmnia</h3>
+                            <div class="ach-date">Since August 2023</div>
+                            <p>Led event planning and execution, managing teams and logistics for events.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EDUCATION SECTION ===== -->
+        <section id="education" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-graduation-cap"></i> Background</div>
+                    <h2>My <span>Education</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="education-timeline reveal reveal-up">
+                    <div class="edu-item">
+                        <div class="edu-card">
+                            <div class="edu-year"><i class="fas fa-calendar-alt"></i> Aug 2023 - Present</div>
+                            <h3>Bachelor of Technology — CSE</h3>
+                            <div class="edu-meta">
+                                <i class="fas fa-building"></i> Lovely Professional University (Phagwara, Punjab)
+                            </div>
+                            <p>Current CGPA: 8.2</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-item">
+                        <div class="edu-card">
+                            <div class="edu-year"><i class="fas fa-calendar-alt"></i> Apr 2021 - Mar 2022</div>
+                            <h3>Intermediate</h3>
+                            <div class="edu-meta">
+                                <i class="fas fa-building"></i> Aishmount The Children's Academy (Deoria, UP)
+                            </div>
+                            <p>Percentage: 92%</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-item">
+                        <div class="edu-card">
+                            <div class="edu-year"><i class="fas fa-calendar-alt"></i> Apr 2019 - Mar 2020</div>
+                            <h3>Matriculation</h3>
+                            <div class="edu-meta">
+                                <i class="fas fa-building"></i> Guru Harkrishan Sr. Sec. Public School (Hanumangarh,
+                                Rajasthan)
+                            </div>
+                            <p>Percentage: 88%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESUME SECTION ===== -->
+        <section id="resume" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-file-alt"></i> Resume</div>
+                    <h2>My <span>Resume</span></h2>
+                    <div class="section-divider"></div>
+                    <p>Download my full professional resume to view a complete breakdown of my experience and
+                        qualifications.</p>
+                </div>
+
+                <div class="resume-wrapper reveal reveal-up">
+                    <div class="resume-card">
+                        <div class="resume-icon-box">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <h3>Nitin Rai — Resume</h3>
+                        <p class="resume-meta">PDF Document • Nitin_Rai_Resume.pdf</p>
+                        <div class="resume-actions">
+                            <a href="Nitin_Rai_Resume.pdf" class="btn btn-primary" target="_blank">
+                                <i class="fas fa-eye"></i> View Resume
+                            </a>
+                            <a href="Nitin_Rai_Resume.pdf" class="btn btn-outline" download="Nitin_Rai_Resume.pdf">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header reveal reveal-up">
+                    <div class="section-label"><i class="fas fa-paper-plane"></i> Contact</div>
+                    <h2>Get In <span>Touch</span></h2>
+                    <div class="section-divider"></div>
+                    <p>Available for compelling analytical challenges and opportunities. Let's connect!</p>
+                </div>
+
+                <div class="contact-grid reveal reveal-up">
+                    <a href="mailto:nitinrai885@gmail.com" class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <p>nitinrai885@gmail.com</p>
+                    </a>
+
+                    <a href="tel:+916393139374" class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Mobile</h3>
+                        <p>+91 6393139374</p>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/nitinrai18" target="_blank" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <h3>LinkedIn</h3>
+                        <p>Connect Professionally</p>
+                    </a>
+
+                    <a href="https://github.com/nitinrai885" target="_blank" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <h3>GitHub</h3>
+                        <p>View Repositories</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">Nitin Rai</div>
+            <p class="footer-copy">© <span id="current-year"></span> Nitin Rai. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/nitinrai18" target="_blank" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/nitinrai885" target="_blank" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="mailto:nitinrai885@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
